@@ -1,3 +1,3 @@
 Welcome to the tutorials wiki!
 `test`
-<kbd>ENTER</kbd>
+You can click <kbd>Copy URL</kbd> button
